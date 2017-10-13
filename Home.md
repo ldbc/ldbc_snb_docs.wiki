@@ -2,11 +2,8 @@
 
 ## Repositories
 
-* Documentation
-  * [Specification](https://github.com/ldbc/ldbc_snb_docs) [[travis](https://travis-ci.org/ldbc/ldbc_snb_docs)]
-  * [Specification (snapshot build)](https://github.com/ldbc/ldbc_snb_docs_snapshot)
-* Implementation
-  * [Data and substitution parameter generator (DATAGEN)](https://github.com/ldbc/ldbc_snb_datagen) [[wiki](https://github.com/ldbc/ldbc_snb_datagen/wiki)] [[travis](https://travis-ci.org/ldbc/ldbc_snb_datagen)]
-  * [Driver (née Jeeves)](https://github.com/ldbc/ldbc_snb_driver) [[wiki](https://github.com/ldbc/ldbc_snb_driver/wiki)] [[travis](https://travis-ci.org/ldbc/ldbc_snb_driver)]
-  * [Implementations (e.g. PostgreSQL)](https://github.com/ldbc/ldbc_snb_implementations) [[travis](https://travis-ci.org/ldbc/ldbc_snb_implementations)]
-  * [Validation data sets](https://github.com/ldbc/ldbc_snb_bi_validation)
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_docs.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_docs) [Specification](https://github.com/ldbc/ldbc_snb_docs) [[snapshot build](https://github.com/ldbc/ldbc_snb_docs_snapshot)] [[wiki](https://github.com/ldbc/ldbc_snb_docs/wiki/)]
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_datagen.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_datagen) [Data and substitution parameter generator (DATAGEN)](https://github.com/ldbc/ldbc_snb_datagen) [[wiki](https://github.com/ldbc/ldbc_snb_datagen/wiki)] 
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_driver.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_driver) [Driver (née Jeeves)](https://github.com/ldbc/ldbc_snb_driver) [[wiki](https://github.com/ldbc/ldbc_snb_driver/wiki)]
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_implementations.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_implementations) [Implementations](https://github.com/ldbc/ldbc_snb_implementations) 
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_bi_validation.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_bi_validation) [BI validation data sets](https://github.com/ldbc/ldbc_snb_bi_validation)
