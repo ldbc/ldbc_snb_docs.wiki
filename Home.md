@@ -2,7 +2,7 @@
 
 ## Repositories
 
-* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_docs.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_docs) [Specification](https://github.com/ldbc/ldbc_snb_docs) [[snapshot build](https://github.com/ldbc/ldbc_snb_docs_snapshot)] [[wiki](https://github.com/ldbc/ldbc_snb_docs/wiki/)]
+* [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_docs.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_docs) [Specification](https://github.com/ldbc/ldbc_snb_docs) [[snapshot build repository](https://github.com/ldbc/ldbc_snb_docs_snapshot)] [[wiki](https://github.com/ldbc/ldbc_snb_docs/wiki/)]
 * [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_datagen.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_datagen) [Data and substitution parameter generator (DATAGEN)](https://github.com/ldbc/ldbc_snb_datagen) [[wiki](https://github.com/ldbc/ldbc_snb_datagen/wiki)] 
 * [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_driver.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_driver) [Driver (née Jeeves)](https://github.com/ldbc/ldbc_snb_driver) [[wiki](https://github.com/ldbc/ldbc_snb_driver/wiki)]
 * [![Build Status](https://travis-ci.org/ldbc/ldbc_snb_implementations.svg?branch=master)](https://travis-ci.org/ldbc/ldbc_snb_implementations) [Implementations](https://github.com/ldbc/ldbc_snb_implementations) 
