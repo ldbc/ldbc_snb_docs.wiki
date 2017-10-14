@@ -31,21 +31,28 @@ Project: [Driver](https://github.com/ldbc/ldbc_snb_driver)
 
 1. Create a new Java project and add the driver as a dependency.
 1. Import the dataset to your database.
-1. Implement the handlers for all operations.
+1. Implement handlers for all operations.
 
-### Validation
+The driver has two modes of operation:
 
-The driver has two modes of operation: 1. generating validation data sets from a database 2. validating a database against an existing validation data sets.
+1. `create_validation_parameters`: generates validation data sets from a database.
+2. `validate_database`: validates a database against an existing validation data sets.
 
-#### Generate validation data set
+#### Generate validation data set (optional)
 
-Project: [Driver](https://github.com/ldbc/ldbc_snb_driver)
-
-Run the driver with an appropriate configuration files. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--validation_parameter_creation.properties)
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--validation_parameter_creation.properties)
 
 1. Provide the directory of the substitution parameters
-1. Provide the JAR file of the implementation (e.g. PostgreSQL)
+1. Provide the JAR file of an existing implementation (e.g. PostgreSQL)
 
 Your validation set is created.
 
 #### Validate database
+
+To perform this step, you should already have a validation data set. To get one, you can either generate it (see [step) or retrieve an existing one for your workload ([Interactive](https://github.com/ldbc/ldbc_snb_interactive_validation) or [BI](https://github.com/ldbc/ldbc_snb_bi_validation)).
+
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--db_validation.properties).
+
+#### Running the workload
+
+TODO
