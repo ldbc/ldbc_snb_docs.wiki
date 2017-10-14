@@ -18,4 +18,4 @@ The repositories are tagged with [`snb`](https://github.com/search?q=topic%3Asnb
 
 ## Overview
 
-* [[Benchmark workflow:]] a high-level overview on how to extend the benchmark with new tools.
+* [[Benchmark workflow]]: a high-level overview on how to extend the benchmark with new tools.
