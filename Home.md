@@ -18,14 +18,14 @@ The repositories are tagged with [`snb`](https://github.com/search?q=topic%3Asnb
 
 ## How to add a new implementation
 
-### Generate the data set and substitution parameters
+### Generating the data set and substitution parameters
 
 Project: [DATAGEN](https://github.com/ldbc/ldbc_snb_datagen)
 
 1. Select the appropriate [serializers](https://github.com/ldbc/ldbc_snb_datagen/wiki/Data-Output) and generate the dataset for scale factor 1 (SF1)
 1. DATAGEN's [parameter generator component](https://github.com/ldbc/ldbc_snb_datagen/tree/master/paramgenerator) generates substitution parameters from a data set. This is automatically invoked when [executing DATAGEN](https://github.com/ldbc/ldbc_snb_datagen/wiki/Compilation_Execution).
 
-### Implement workload
+### Implementing a workload
 
 Project: [Driver](https://github.com/ldbc/ldbc_snb_driver)
 
@@ -38,7 +38,7 @@ The driver has two modes of operation:
 1. `create_validation_parameters`: generates validation data sets from a database.
 2. `validate_database`: validates a database against an existing validation data sets.
 
-#### Generate validation data set (optional)
+#### Generating the validation data set (optional)
 
 Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--validation_parameter_creation.properties)
 
@@ -47,7 +47,7 @@ Run the driver with an appropriate configuration file. For an example, see the [
 
 Your validation set is created.
 
-#### Validate database
+#### Validating a implementation
 
 To perform this step, you should already have a validation data set. To get one, you can either generate it (see [step) or retrieve an existing one for your workload ([Interactive](https://github.com/ldbc/ldbc_snb_interactive_validation) or [BI](https://github.com/ldbc/ldbc_snb_bi_validation)).
 
