@@ -9,21 +9,24 @@ Project: [DATAGEN](https://github.com/ldbc/ldbc_snb_datagen)
 
 Project: [Driver](https://github.com/ldbc/ldbc_snb_driver)
 
+1. Build the driver project. You will need it both as a Maven dependency and as a standalone JAR file.
 1. Create a new Java project and add the driver as a dependency.
 1. Import the dataset to your database.
 1. Implement handlers for all operations.
 
-The driver has two modes of operation:
+The driver can operate in multiple modes. For most relevant modes are the following:
 
 1. `create_validation_parameters`: generates validation data sets from a database.
-2. `validate_database`: validates a database against an existing validation data sets.
+2. `validate_database`: validates a database against an existing validation data sets (testing).
+3. default: runs the performance measurements for the workload (benchmarking).
 
 #### Generating the validation data set (optional)
 
 Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--validation_parameter_creation.properties)
 
-1. Provide the directory of the substitution parameters
-1. Provide the JAR file of an existing implementation (e.g. PostgreSQL)
+1. Provide the directory of the substitution parameters.
+1. Provide the JAR file of the driver.
+1. Provide the JAR file of an existing implementation (e.g. PostgreSQL).
 
 Your validation set is created.
 
