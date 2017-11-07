@@ -2,7 +2,7 @@
 
 Project: [DATAGEN](https://github.com/ldbc/ldbc_snb_datagen)
 
-1. Select the appropriate [serializers](https://github.com/ldbc/ldbc_snb_datagen/wiki/Data-Output) and generate the dataset for scale factor 1 (SF1)
+1. Select the appropriate [serializers](https://github.com/ldbc/ldbc_snb_datagen/wiki/Data-Output) and generate the dataset for scale factor 1 (SF1).
 1. DATAGEN's [parameter generator component](https://github.com/ldbc/ldbc_snb_datagen/tree/master/paramgenerator) generates substitution parameters from a data set. This is automatically invoked when [executing DATAGEN](https://github.com/ldbc/ldbc_snb_datagen/wiki/Compilation_Execution).
 
 ### Implementing a workload
