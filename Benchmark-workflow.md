@@ -22,7 +22,7 @@ The driver can operate in multiple modes. For most relevant modes are the follow
 
 #### Generating the validation data set (optional)
 
-Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--validation_parameter_creation.properties)
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/postgres-create_validation_parameters.properties) config.
 
 1. Provide the directory of the substitution parameters.
 1. Provide the JAR file of the driver.
@@ -34,8 +34,8 @@ Your validation set is created.
 
 To perform this step, you should already have a validation data set. To get one, you can either generate it (see [the related step](https://github.com/ldbc/ldbc_snb_docs/wiki/Benchmark-workflow#generating-the-data-set-and-substitution-parameters)) or retrieve an existing one for your workload ([Interactive](https://github.com/ldbc/ldbc_snb_interactive_validation) or [BI](https://github.com/ldbc/ldbc_snb_bi_validation)).
 
-Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_bi_validation/blob/master/postgres/readwrite_postgres--ldbc_driver_config--db_validation.properties).
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/postgres-validate_db.properties) config.
 
 #### Running the workload
 
-TODO
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/postgres-benchmark.properties) config.
