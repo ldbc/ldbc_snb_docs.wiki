@@ -20,7 +20,9 @@ The driver can operate in multiple modes. For most relevant modes are the follow
 2. `validate_database`: validates a database against an existing validation data sets (testing).
 3. default: runs the performance measurements for the workload (benchmarking).
 
-#### Generating the validation data set (optional)
+#### Generating the validation data set
+
+_This step is only required if you are working on an implementation that you want to use as a basis for validation._
 
 Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/bi-create-validation-parameters.properties) config.
 
@@ -30,7 +32,7 @@ Run the driver with an appropriate configuration file. For an example, see the [
 
 Your validation set is created.
 
-#### Validating a implementation
+#### Validating an implementation
 
 To perform this step, you should already have a validation data set. To get one, you can either generate it (see [the related step](https://github.com/ldbc/ldbc_snb_docs/wiki/Benchmark-workflow#generating-the-data-set-and-substitution-parameters)) or retrieve an existing one for your workload ([Interactive](https://github.com/ldbc/ldbc_snb_interactive_validation) or [BI](https://github.com/ldbc/ldbc_snb_bi_validation)).
 
