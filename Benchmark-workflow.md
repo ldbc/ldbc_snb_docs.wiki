@@ -38,6 +38,6 @@ To perform this step, you should already have a validation data set. To get one,
 
 Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/bi-validate.properties) config.
 
-#### Running the workload
+#### Running the benchmark
 
-Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/bi-benchmark.properties) config.
+Run the driver with an appropriate configuration file. For an example, see the [PostgreSQL](https://github.com/ldbc/ldbc_snb_implementations/blob/master/postgres/bi-benchmark.properties) config. Make sure you set the workload's `parameters_dir` property to the appropriate `substitution_parameters` directory (produced by [the generator](https://github.com/ldbc/ldbc_snb_datagen/tree/master/paramgenerator)). For the Interactive workload, also set the `updates_dir` property to the appropriate `social_network` directory containing the `updateStream*` files.
